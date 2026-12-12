@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explora Perú | Guía de Viajes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Encabezado principal -->
+  <header>
+    <h1>Explora Perú</h1>
+    <p>Descubre cultura, aventura y gastronomía en un solo lugar</p>
+  </header>
+
+  <!-- Contenido principal con 3 pantallas -->
+  <main>
+
+    <!-- PANTALLA 1: EXPLORADOR -->
+    <section id="explorador" class="pantalla activa" aria-labelledby="titulo-explorador">
+      <h2 id="titulo-explorador">Modo Explorador: Aventura y Naturaleza</h2>
+
+      <div class="grid-tarjetas">
+        <article>
+          <h3>Camino Inca a Machu Picchu</h3>
+          <p>Ruta de senderismo de 4 días atravesando bosques nubosos, pasos de alta montaña y sitios arqueológicos en Cusco.</p>
+          <span class="etiqueta">Dificultad: Alta</span>
+        </article>
+
+        <article>
+          <h3>Montaña de Siete Colores (Vinicunca)</h3>
+          <p>Caminata a más de 5,000 m s. n. m. con vistas panorámicas de formaciones minerales naturales y nevados cercanos.</p>
+          <span class="etiqueta">Altitud: 5,200 m</span>
+        </article>
+
+        <article>
+          <h3>Reserva Nacional Tambopata</h3>
+          <p>Expedición en la selva amazónica de Madre de Dios para avistamiento de guacamayos, nutrias gigantes y caminatas nocturnas.</p>
+          <span class="etiqueta">Selva Amazónica</span>
+        </article>
+      </div>
+
+      <div class="contenedor-tabla">
+        <table>
+          <caption>Presupuesto Estimado - Ruta Explorador (5 días)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Concepto</th>
+              <th scope="col">Detalle</th>
+              <th scope="col">Costo (PEN)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Vuelos internos</td>
+              <td>Lima – Cusco – Lima</td>
+              <td>S/ 450</td>
+            </tr>
+            <tr>
+              <td>Tours y entradas</td>
+              <td>Boleto Turístico + Machu Picchu</td>
+              <td>S/ 680</td>
+            </tr>
+            <tr>
+              <td>Hospedaje</td>
+              <td>Hostales y campamento (4 noches)</td>
+              <td>S/ 320</td>
+            </tr>
+            <tr>
+              <td>Alimentación</td>
+              <td>Menús locales y snacks de ruta</td>
+              <td>S/ 250</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Total Estimado por Persona</td>
+              <td>S/ 1,700</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANTALLA 2: FAMILIA -->
+    <section id="familia" class="pantalla" aria-labelledby="titulo-familia">
+      <h2 id="titulo-familia">Modo Familia: Viajes Cómodos y Culturales</h2>
+
+      <div class="grid-tarjetas">
+        <article>
+          <h3>Islas Ballestas y Reserva de Paracas</h3>
+          <p>Paseo seguro en deslizador por la costa de Ica para observar lobos marinos, pingüinos de Humboldt y aves guaneras.</p>
+          <span class="etiqueta">Apto para niños</span>
+        </article>
+
+        <article>
+          <h3>Valle Sagrado de los Incas</h3>
+          <p>Recorrido tranquilo en transporte privado por Pisac, Ollantaytambo y mercados artesanales tradicionales.</p>
+          <span class="etiqueta">Ritmo pausado</span>
+        </article>
+
+        <article>
+          <h3>Circuito Mágico del Agua (Lima)</h3>
+          <p>Parque urbano con espectáculo nocturno de fuentes cibernéticas, luces y música en el corazón de la capital.</p>
+          <span class="etiqueta">Actividad nocturna</span>
+        </article>
+      </div>
+
+      <div class="contenedor-tabla">
+        <table>
+          <caption>Presupuesto Estimado - Paquete Familiar (4 personas / 4 días)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Concepto</th>
+              <th scope="col">Detalle</th>
+              <th scope="col">Costo (PEN)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Transporte privado</td>
+              <td>Van turística Lima – Paracas – Ica</td>
+              <td>S/ 950</td>
+            </tr>
+            <tr>
+              <td>Hotel Familiar</td>
+              <td>Habitación cuádruple con desayuno (3 noches)</td>
+              <td>S/ 1,200</td>
+            </tr>
+            <tr>
+              <td>Actividades</td>
+              <td>Paseo en bote y entradas a reservas</td>
+              <td>S/ 480</td>
+            </tr>
+            <tr>
+              <td>Alimentación</td>
+              <td>Restaurantes familiares (almuerzos y cenas)</td>
+              <td>S/ 850</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Total Estimado Familiar (4 personas)</td>
+              <td>S/ 3,480</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- PANTALLA 3: MODO SIMPLE -->
+    <section id="modo-simple" class="pantalla" aria-labelledby="titulo-simple">
+      <h2 id="titulo-simple">Modo Simple: Guía Rápida y Esencial</h2>
+
+      <article>
+        <h3>1. Elige tu destino principal</h3>
+        <p><strong>Cusco</strong> para historia inca, <strong>Lima</strong> para gastronomía y <strong>Arequipa</strong> para arquitectura y cañones.</p>
+      </article>
+
+      <article>
+        <h3>2. Documentos y moneda</h3>
+        <p>Lleva tu documento de identidad o pasaporte vigente. La moneda oficial es el <strong>Sol (S/)</strong>.</p>
+      </article>
+
+      <article>
+        <h3>3. Recomendación de salud</h3>
+        <p>Si viajas a zonas altas como Cusco o Puno, descansa el primer día y toma abundante agua.</p>
+      </article>
+
+      <div class="contenedor-tabla">
+        <table>
+          <caption>Resumen Rápido de Gasto Diario por Persona</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tipo de Viaje</th>
+              <th scope="col">Gasto Diario</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Económico (Mochilero)</td>
+              <td>S/ 150 por día</td>
+            </tr>
+            <tr>
+              <td>Estándar (Comodidad media)</td>
+              <td>S/ 350 por día</td>
+            </tr>
+            <tr>
+              <td>Confort (Todo incluido)</td>
+              <td>S/ 700+ por día</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>Promedio Recomendado</td>
+              <td>S/ 350 / día</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <button type="button" id="btn-ayuda-rapida">Ver resumen rápido de viaje</button>
+    </section>
+
+  </main>
+
+  <!-- Barra de navegación inferior -->
+  <nav class="barra-inferior" aria-label="Modos de viaje">
+    <button type="button" data-target="explorador" aria-selected="true">
+      <span>🧭</span>
+      <span>Explorador</span>
+    </button>
+    <button type="button" data-target="familia" aria-selected="false">
+      <span>👨‍👩‍👧‍👦</span>
+      <span>Familia</span>
+    </button>
+    <button type="button" data-target="modo-simple" aria-selected="false">
+      <span>✨</span>
+      <span>Modo Simple</span>
+    </button>
+  </nav>
+
+  <!-- Script ligero para alternar entre las 3 pantallas -->
+  <script>
+    const botones = document.querySelectorAll('.barra-inferior button');
+    const pantallas = document.querySelectorAll('.pantalla');
+
+    botones.forEach(boton => {
+      boton.addEventListener('click', () => {
+        botones.forEach(b => b.setAttribute('aria-selected', 'false'));
+        boton.setAttribute('aria-selected', 'true');
+
+        const objetivo = boton.getAttribute('data-target');
+        pantallas.forEach(pantalla => {
+          pantalla.classList.toggle('activa', pantalla.id === objetivo);
+        });
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    const btnAyuda = document.getElementById('btn-ayuda-rapida');
+    if (btnAyuda) {
+      btnAyuda.addEventListener('click', () => {
+        alert('Consejo Explora Perú: Moneda en Soles (S/), lleva protector solar y confirma tus reservas con anticipación.');
+      });
+    }
+  </script>
+
+</body>
+</html>
