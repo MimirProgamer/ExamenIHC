@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Modo Simple (Mayor legibilidad: 20px y botones de ancho completo)
+   ========================================================================== */
+#modo-simple {
+  font-size: 20px;
+}
+
+#modo-simple h2 {
+  font-size: 1.35em;
+}
+
+#modo-simple article {
+  border-left: 5px solid var(--color-accent);
+  margin-bottom: 1.25rem;
+}
+
+#modo-simple article h3 {
+  font-size: 1.15em;
+}
+
+#modo-simple p,
+#modo-simple td,
+#modo-simple th,
+#modo-simple caption {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+#modo-simple button {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  font-size: 20px;
+  font-weight: 700;
+  background-color: var(--color-accent);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-btn);
+  cursor: pointer;
+  margin-top: 0.75rem;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+#modo-simple button:hover {
+  background-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+}
+
+#modo-simple button:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
